@@ -1,0 +1,9 @@
+# prod
+dist/
+
+# deps
+node_modules/
+
+# misc
+server/.instances/*
+.DS_Store

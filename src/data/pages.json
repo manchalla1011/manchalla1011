@@ -1,0 +1,83 @@
+{
+  "8f5d98a0-61ef-4e2a-b562-4faf743865e3": {
+    "id": "8f5d98a0-61ef-4e2a-b562-4faf743865e3",
+    "paths": {
+      "en": "404",
+      "default": "404"
+    }
+  },
+  "fc58c87a-15ee-41d3-bb99-daa8e8839aee": {
+    "id": "fc58c87a-15ee-41d3-bb99-daa8e8839aee",
+    "paths": {
+      "en": "login",
+      "default": "login"
+    }
+  },
+  "c68fb136-e650-43f3-b07d-0975109ea670": {
+    "id": "c68fb136-e650-43f3-b07d-0975109ea670",
+    "paths": {
+      "en": "forgot-password",
+      "default": "forgot-password"
+    }
+  },
+  "c4c6c3b0-e144-43ea-976a-887420bc5474": {
+    "id": "c4c6c3b0-e144-43ea-976a-887420bc5474",
+    "paths": {
+      "en": "signup",
+      "default": "signup"
+    }
+  },
+  "2950ec52-d953-46df-bb80-ca3184b8cd96": {
+    "id": "2950ec52-d953-46df-bb80-ca3184b8cd96",
+    "paths": {
+      "en": "home",
+      "default": "home"
+    },
+    "isHomePage": true
+  },
+  "90fef7d2-d089-4139-b6fc-356c9f544ef1": {
+    "id": "90fef7d2-d089-4139-b6fc-356c9f544ef1",
+    "paths": {
+      "en": "enquiries",
+      "default": "enquiries"
+    }
+  },
+  "53f9ebaa-e8d6-4944-8baa-b8c0278a8c6d": {
+    "id": "53f9ebaa-e8d6-4944-8baa-b8c0278a8c6d",
+    "paths": {
+      "default": "appointments"
+    }
+  },
+  "daec11fd-c182-4eb8-9c57-00a7bea43bcd": {
+    "id": "daec11fd-c182-4eb8-9c57-00a7bea43bcd",
+    "paths": {
+      "default": "calls"
+    }
+  },
+  "6936171a-f326-4ada-a08a-95076f128959": {
+    "id": "6936171a-f326-4ada-a08a-95076f128959",
+    "paths": {
+      "en": "jobs",
+      "default": "jobs"
+    }
+  },
+  "ef2d0a6d-100c-451f-9337-697c8ab8189d": {
+    "id": "ef2d0a6d-100c-451f-9337-697c8ab8189d",
+    "paths": {
+      "en": "customers",
+      "default": "customers"
+    }
+  },
+  "76419c2a-f2bb-4b2f-9c5d-a16b10e3517e": {
+    "id": "76419c2a-f2bb-4b2f-9c5d-a16b10e3517e",
+    "paths": {
+      "default": "technicians"
+    }
+  },
+  "2ad58417-befb-4139-acbf-f9f6a172a60e": {
+    "id": "2ad58417-befb-4139-acbf-f9f6a172a60e",
+    "paths": {
+      "default": "settings"
+    }
+  }
+}

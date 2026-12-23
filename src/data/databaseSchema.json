@@ -1,0 +1,82 @@
+{
+  "tables": {
+    "storage.privateFiles": {
+      "schema": "storage",
+      "name": "privateFiles",
+      "columns": {
+        "path": {
+          "type": "text"
+        },
+        "prefix": {
+          "type": "text"
+        },
+        "name": {
+          "type": "text"
+        },
+        "ext": {
+          "type": "text"
+        },
+        "type": {
+          "type": "text"
+        },
+        "size": {
+          "type": "bigint"
+        },
+        "tags": {
+          "type": "jsonb"
+        },
+        "signedUploadUrl": {
+          "type": "text"
+        },
+        "signedUploadUrlExpiresAt": {
+          "type": "timestamp with time zone"
+        },
+        "createdAt": {
+          "type": "timestamp with time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp with time zone"
+        }
+      }
+    },
+    "storage.publicFiles": {
+      "schema": "storage",
+      "name": "publicFiles",
+      "columns": {
+        "path": {
+          "type": "text"
+        },
+        "prefix": {
+          "type": "text"
+        },
+        "name": {
+          "type": "text"
+        },
+        "ext": {
+          "type": "text"
+        },
+        "type": {
+          "type": "text"
+        },
+        "size": {
+          "type": "bigint"
+        },
+        "tags": {
+          "type": "jsonb"
+        },
+        "signedUploadUrl": {
+          "type": "text"
+        },
+        "signedUploadUrlExpiresAt": {
+          "type": "timestamp with time zone"
+        },
+        "createdAt": {
+          "type": "timestamp with time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp with time zone"
+        }
+      }
+    }
+  }
+}

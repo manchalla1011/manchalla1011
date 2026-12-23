@@ -1,0 +1,872 @@
+[
+  {
+    "id": "ai-gateway",
+    "actions": [
+      "ai-gateway/embed-text",
+      "ai-gateway/generate-image",
+      "ai-gateway/generate-speech",
+      "ai-gateway/generate-text",
+      "ai-gateway/transcribe-speech"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "airtable",
+    "actions": [
+      "airtable/attachments-upload",
+      "airtable/records-create",
+      "airtable/records-delete",
+      "airtable/records-delete-multiple",
+      "airtable/records-list",
+      "airtable/records-retrieve",
+      "airtable/records-update",
+      "airtable/records-update-multiple"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "airtable"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "anakin",
+    "actions": [
+      "anakin/get-scrape-job",
+      "anakin/scrape-url",
+      "anakin/scrape-urls-batch",
+      "anakin/start-scrape-job"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "apitemplate",
+    "actions": [
+      "apitemplate/create-image",
+      "apitemplate/create-pdf",
+      "apitemplate/merge-pdfs"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "auth0",
+    "actions": [],
+    "hooks": [
+      "auth-refresh/integration:auth0"
+    ],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "aws-s3",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "aws-s3"
+    ],
+    "binding": false
+  },
+  {
+    "id": "cloudflare",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "cloudflare"
+    ],
+    "binding": false
+  },
+  {
+    "id": "cloudinary",
+    "actions": [
+      "cloudinary/api-resource",
+      "cloudinary/api-resources",
+      "cloudinary/api-sign-request",
+      "cloudinary/api-update",
+      "cloudinary/private-download-url",
+      "cloudinary/uploader-destroy",
+      "cloudinary/uploader-explicit",
+      "cloudinary/uploader-upload",
+      "cloudinary/url"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "custom-auth",
+    "actions": [
+      "custom-auth/auth-set-user"
+    ],
+    "hooks": [
+      "auth-refresh/integration:custom-auth"
+    ],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "customerio",
+    "actions": [
+      "customerio/app-send-email",
+      "customerio/app-send-push",
+      "customerio/track-add-device",
+      "customerio/track-anonymous",
+      "customerio/track-delete-device",
+      "customerio/track-destroy",
+      "customerio/track-event",
+      "customerio/track-identify",
+      "customerio/track-merge-customers",
+      "customerio/track-suppress",
+      "customerio/track-unsuppress"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "digital-ocean-storage",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "digital-ocean-storage"
+    ],
+    "binding": false
+  },
+  {
+    "id": "google-cloud-storage",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "google-cloud-storage"
+    ],
+    "binding": false
+  },
+  {
+    "id": "googleanalytics",
+    "actions": [
+      "googleanalytics/compatibility-check",
+      "googleanalytics/metadata-get",
+      "googleanalytics/reports-run",
+      "googleanalytics/reports-run-realtime"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "googleanalytics"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "googlecalendar",
+    "actions": [
+      "googlecalendar/calendars-list",
+      "googlecalendar/events-create",
+      "googlecalendar/events-delete",
+      "googlecalendar/events-get",
+      "googlecalendar/events-list",
+      "googlecalendar/events-update"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "googlecalendar"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "googledocs",
+    "actions": [
+      "googledocs/documents-append-text",
+      "googledocs/documents-create-blank",
+      "googledocs/documents-create-from-template",
+      "googledocs/documents-export",
+      "googledocs/documents-get",
+      "googledocs/documents-get-text",
+      "googledocs/documents-insert-image",
+      "googledocs/documents-replace-text"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "googledrive",
+    "actions": [
+      "googledrive/drives-list",
+      "googledrive/files-copy",
+      "googledrive/files-delete",
+      "googledrive/files-download",
+      "googledrive/files-export",
+      "googledrive/files-get",
+      "googledrive/files-list",
+      "googledrive/files-trash",
+      "googledrive/files-update",
+      "googledrive/files-upload",
+      "googledrive/folders-create",
+      "googledrive/permissions-create",
+      "googledrive/permissions-delete",
+      "googledrive/permissions-list"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "googledrive"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "googlesheets",
+    "actions": [
+      "googlesheets/spreadsheets-values-append",
+      "googlesheets/spreadsheets-values-delete",
+      "googlesheets/spreadsheets-values-get",
+      "googlesheets/spreadsheets-values-list",
+      "googlesheets/spreadsheets-values-update"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "googlesheets"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "http-request",
+    "actions": [
+      "http-request/http-request"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "http-request"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "hubspot",
+    "actions": [
+      "hubspot/associations-create",
+      "hubspot/associations-remove",
+      "hubspot/companies-create",
+      "hubspot/companies-delete",
+      "hubspot/companies-get",
+      "hubspot/companies-list",
+      "hubspot/companies-search",
+      "hubspot/companies-update",
+      "hubspot/contacts-create",
+      "hubspot/contacts-delete",
+      "hubspot/contacts-get",
+      "hubspot/contacts-list",
+      "hubspot/contacts-search",
+      "hubspot/contacts-update",
+      "hubspot/contacts-upsert",
+      "hubspot/deals-create",
+      "hubspot/deals-delete",
+      "hubspot/deals-get",
+      "hubspot/deals-list",
+      "hubspot/deals-search",
+      "hubspot/deals-update",
+      "hubspot/engagements-create",
+      "hubspot/engagements-delete",
+      "hubspot/engagements-get",
+      "hubspot/engagements-list",
+      "hubspot/engagements-search",
+      "hubspot/engagements-update",
+      "hubspot/forms-get",
+      "hubspot/forms-list",
+      "hubspot/forms-submit",
+      "hubspot/lists-add-contacts",
+      "hubspot/lists-remove-contacts",
+      "hubspot/tickets-create",
+      "hubspot/tickets-delete",
+      "hubspot/tickets-get",
+      "hubspot/tickets-list",
+      "hubspot/tickets-search",
+      "hubspot/tickets-update"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "hubspot"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "intercom",
+    "actions": [
+      "intercom/companies-create",
+      "intercom/companies-delete",
+      "intercom/companies-list",
+      "intercom/companies-retrieve",
+      "intercom/companies-update",
+      "intercom/contacts-add-note",
+      "intercom/contacts-archive",
+      "intercom/contacts-attach-company",
+      "intercom/contacts-detach-company",
+      "intercom/contacts-merge",
+      "intercom/contacts-tag",
+      "intercom/contacts-unarchive",
+      "intercom/contacts-untag",
+      "intercom/conversations-create",
+      "intercom/conversations-manage",
+      "intercom/conversations-reply",
+      "intercom/conversations-retrieve",
+      "intercom/conversations-search",
+      "intercom/leads-create",
+      "intercom/leads-delete",
+      "intercom/leads-list",
+      "intercom/leads-retrieve",
+      "intercom/leads-update",
+      "intercom/send-message",
+      "intercom/tags-create",
+      "intercom/tickets-create",
+      "intercom/tickets-reply",
+      "intercom/tickets-search",
+      "intercom/tickets-update",
+      "intercom/track-event",
+      "intercom/users-create",
+      "intercom/users-delete",
+      "intercom/users-list",
+      "intercom/users-retrieve",
+      "intercom/users-update"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "intercom"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "make",
+    "actions": [
+      "make/scenarios-run"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "monday",
+    "actions": [
+      "monday/archive-board",
+      "monday/archive-group",
+      "monday/archive-item",
+      "monday/change-column-title",
+      "monday/change-column-value",
+      "monday/change-item-name",
+      "monday/change-multiple-column-values",
+      "monday/change-simple-column-value",
+      "monday/create-board",
+      "monday/create-column",
+      "monday/create-group",
+      "monday/create-item",
+      "monday/create-subitem",
+      "monday/create-update",
+      "monday/delete-board",
+      "monday/delete-column",
+      "monday/delete-group",
+      "monday/delete-item",
+      "monday/delete-update",
+      "monday/duplicate-board",
+      "monday/duplicate-group",
+      "monday/duplicate-item",
+      "monday/edit-update",
+      "monday/get-board",
+      "monday/get-item",
+      "monday/get-items-by-column-value",
+      "monday/list-boards",
+      "monday/list-columns",
+      "monday/list-groups",
+      "monday/list-items",
+      "monday/list-subitems",
+      "monday/list-updates",
+      "monday/move-item-to-board",
+      "monday/move-item-to-group",
+      "monday/update-board",
+      "monday/update-group"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "monday"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "mssql",
+    "actions": [
+      "mssql/sql-execute"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "mysql",
+    "actions": [
+      "mysql/sql-execute"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "n8n",
+    "actions": [
+      "n8n/executions-get",
+      "n8n/executions-list",
+      "n8n/workflows-trigger"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "n8n"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "notion",
+    "actions": [
+      "notion/blocks-children-append",
+      "notion/blocks-children-list",
+      "notion/blocks-delete",
+      "notion/blocks-update",
+      "notion/databases-query",
+      "notion/databases-retrieve",
+      "notion/databases-search",
+      "notion/pages-archive",
+      "notion/pages-create",
+      "notion/pages-retrieve",
+      "notion/pages-update",
+      "notion/users-list",
+      "notion/users-retrieve"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "notion"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "openai",
+    "actions": [
+      "openai/audio-speech-create",
+      "openai/chat-completions-create",
+      "openai/chat-completions-delete",
+      "openai/chat-completions-list",
+      "openai/chat-completions-messages-list",
+      "openai/chat-completions-retrieve",
+      "openai/chat-completions-update",
+      "openai/conversations-create",
+      "openai/conversations-delete",
+      "openai/conversations-items-create",
+      "openai/conversations-items-delete",
+      "openai/conversations-items-list",
+      "openai/conversations-items-retrieve",
+      "openai/conversations-retrieve",
+      "openai/conversations-update",
+      "openai/images-generate",
+      "openai/responses-cancel",
+      "openai/responses-create",
+      "openai/responses-delete",
+      "openai/responses-input-items-list",
+      "openai/responses-retrieve"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "openid",
+    "actions": [],
+    "hooks": [
+      "auth-refresh/integration:openid"
+    ],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "postgresql",
+    "actions": [
+      "postgresql/sql-execute"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "postmark",
+    "actions": [
+      "postmark/send-email"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "resend",
+    "actions": [
+      "resend/emails-send"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "s3-compatible",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "s3-compatible"
+    ],
+    "binding": false
+  },
+  {
+    "id": "segment",
+    "actions": [
+      "segment/alias",
+      "segment/group",
+      "segment/identify",
+      "segment/page",
+      "segment/screen",
+      "segment/track"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "sendgrid",
+    "actions": [
+      "sendgrid/mail-send"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "slack",
+    "actions": [
+      "slack/chat-post-message",
+      "slack/conversations-history",
+      "slack/conversations-list",
+      "slack/send-approval-request",
+      "slack/users-list"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "stripe",
+    "actions": [
+      "stripe/charges-capture",
+      "stripe/charges-create",
+      "stripe/charges-list",
+      "stripe/charges-retrieve",
+      "stripe/charges-search",
+      "stripe/charges-update",
+      "stripe/checkout-sessions-create",
+      "stripe/checkout-sessions-expire",
+      "stripe/checkout-sessions-line-items-list",
+      "stripe/checkout-sessions-list",
+      "stripe/checkout-sessions-retrieve",
+      "stripe/checkout-sessions-update",
+      "stripe/customers-create",
+      "stripe/customers-delete",
+      "stripe/customers-list",
+      "stripe/customers-payment-methods-list",
+      "stripe/customers-payment-methods-retrieve",
+      "stripe/customers-retrieve",
+      "stripe/customers-search",
+      "stripe/customers-update",
+      "stripe/invoice-items-create",
+      "stripe/invoice-items-delete",
+      "stripe/invoice-items-list",
+      "stripe/invoice-items-retrieve",
+      "stripe/invoice-items-update",
+      "stripe/invoices-add-lines",
+      "stripe/invoices-attach-payment",
+      "stripe/invoices-create",
+      "stripe/invoices-delete",
+      "stripe/invoices-finalize",
+      "stripe/invoices-list",
+      "stripe/invoices-list-line-items",
+      "stripe/invoices-mark-uncollectible",
+      "stripe/invoices-pay",
+      "stripe/invoices-preview-create",
+      "stripe/invoices-remove-lines",
+      "stripe/invoices-retrieve",
+      "stripe/invoices-search",
+      "stripe/invoices-send",
+      "stripe/invoices-update",
+      "stripe/invoices-update-line-item",
+      "stripe/invoices-update-lines",
+      "stripe/invoices-void",
+      "stripe/payment-intents-cancel",
+      "stripe/payment-intents-capture",
+      "stripe/payment-intents-confirm",
+      "stripe/payment-intents-create",
+      "stripe/payment-intents-list",
+      "stripe/payment-intents-retrieve",
+      "stripe/payment-intents-search",
+      "stripe/payment-intents-update",
+      "stripe/payment-methods-attach",
+      "stripe/payment-methods-create",
+      "stripe/payment-methods-detach",
+      "stripe/payment-methods-list",
+      "stripe/payment-methods-retrieve",
+      "stripe/payment-methods-update",
+      "stripe/prices-create",
+      "stripe/prices-list",
+      "stripe/prices-retrieve",
+      "stripe/prices-search",
+      "stripe/prices-update",
+      "stripe/products-create",
+      "stripe/products-delete",
+      "stripe/products-list",
+      "stripe/products-retrieve",
+      "stripe/products-search",
+      "stripe/products-update",
+      "stripe/refunds-cancel",
+      "stripe/refunds-create",
+      "stripe/refunds-list",
+      "stripe/refunds-retrieve",
+      "stripe/refunds-update",
+      "stripe/setup-intents-cancel",
+      "stripe/setup-intents-confirm",
+      "stripe/setup-intents-create",
+      "stripe/setup-intents-list",
+      "stripe/setup-intents-retrieve",
+      "stripe/setup-intents-update",
+      "stripe/subscriptions-cancel",
+      "stripe/subscriptions-create",
+      "stripe/subscriptions-list",
+      "stripe/subscriptions-migrate",
+      "stripe/subscriptions-resume",
+      "stripe/subscriptions-retrieve",
+      "stripe/subscriptions-search",
+      "stripe/subscriptions-update"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "stripe"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "supabase",
+    "actions": [
+      "supabase/delete",
+      "supabase/functions-invoke",
+      "supabase/insert",
+      "supabase/rpc",
+      "supabase/select",
+      "supabase/storage-copy",
+      "supabase/storage-create-signed-url",
+      "supabase/storage-download",
+      "supabase/storage-get-public-url",
+      "supabase/storage-list",
+      "supabase/storage-move",
+      "supabase/storage-remove",
+      "supabase/storage-update",
+      "supabase/storage-upload",
+      "supabase/update",
+      "supabase/upsert"
+    ],
+    "hooks": [
+      "auth-mock/integration:supabase",
+      "auth-refresh/integration:supabase"
+    ],
+    "tableViews": [
+      "supabase"
+    ],
+    "storageDrivers": [],
+    "binding": true
+  },
+  {
+    "id": "telegram",
+    "actions": [
+      "telegram/answer-callback-query",
+      "telegram/delete-message",
+      "telegram/edit-message-text",
+      "telegram/get-chat",
+      "telegram/send-approval-request",
+      "telegram/send-document",
+      "telegram/send-message",
+      "telegram/send-photo"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "twilio",
+    "actions": [
+      "twilio/calls-create",
+      "twilio/calls-fetch",
+      "twilio/calls-list",
+      "twilio/calls-update",
+      "twilio/messages-fetch",
+      "twilio/messages-list",
+      "twilio/messages-send",
+      "twilio/verify-check",
+      "twilio/verify-start"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "twilio"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "weweb",
+    "actions": [
+      "agent-delete-conversation",
+      "agent-delete-conversations",
+      "agent-refuse-run",
+      "agent-rename-conversation",
+      "break-loop",
+      "call-agent",
+      "cancel-job",
+      "cleanup-jobs",
+      "continue-loop",
+      "create-variable",
+      "custom-js",
+      "execute-backend-workflow",
+      "filter",
+      "if",
+      "loop",
+      "next",
+      "notes",
+      "reset-variables",
+      "return",
+      "return-response",
+      "return-result",
+      "schedule-job",
+      "schedule-jobs",
+      "send-email",
+      "send-streaming-response",
+      "sql-execute",
+      "storage-copy",
+      "storage-delete",
+      "storage-get",
+      "storage-get-signed-upload-url",
+      "storage-get-signed-url",
+      "storage-move",
+      "storage-put",
+      "switch",
+      "table-delete",
+      "table-insert",
+      "table-select",
+      "table-update",
+      "throw",
+      "trycatch",
+      "update-variable",
+      "wait",
+      "while-loop"
+    ],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "weweb-auth",
+    "actions": [
+      "weweb-auth/user-create",
+      "weweb-auth/user-delete",
+      "weweb-auth/user-update",
+      "weweb-auth/user-update-password"
+    ],
+    "hooks": [
+      "auth-mock/integration:weweb-auth",
+      "auth-refresh/integration:weweb-auth"
+    ],
+    "tableViews": [],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "weweb-storage",
+    "actions": [],
+    "hooks": [],
+    "tableViews": [],
+    "storageDrivers": [
+      "weweb-storage"
+    ],
+    "binding": false
+  },
+  {
+    "id": "whatsapp",
+    "actions": [
+      "whatsapp/create-template",
+      "whatsapp/delete-template",
+      "whatsapp/list-templates",
+      "whatsapp/mark-as-read",
+      "whatsapp/send-approval-request",
+      "whatsapp/send-contacts",
+      "whatsapp/send-interactive",
+      "whatsapp/send-location",
+      "whatsapp/send-media",
+      "whatsapp/send-reaction",
+      "whatsapp/send-template",
+      "whatsapp/send-text"
+    ],
+    "hooks": [],
+    "tableViews": [
+      "whatsapp"
+    ],
+    "storageDrivers": [],
+    "binding": false
+  },
+  {
+    "id": "xano",
+    "actions": [
+      "xano/auth-set-user",
+      "xano/request"
+    ],
+    "hooks": [
+      "auth-refresh/integration:xano"
+    ],
+    "tableViews": [
+      "xano"
+    ],
+    "storageDrivers": [],
+    "binding": true
+  }
+]
