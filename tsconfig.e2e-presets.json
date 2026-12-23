@@ -1,0 +1,4 @@
+{
+    "extends": "./tsconfig.e2e.json",
+    "include": ["src/_front/rendering/e2ePresets.test.ts"]
+}

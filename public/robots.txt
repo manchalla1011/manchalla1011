@@ -1,0 +1,3 @@
+User-agent:*
+Disallow:
+Sitemap: https://c1d630aa-e547-4e8e-9578-100a2b1b8445.weweb-preview.io/sitemap.xml
